@@ -1,0 +1,22 @@
+2025-10-03 13:14:16,681 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-10-03 13:19:35,728 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-10-03 13:19:35,730 [INFO] logging in using static token
+2025-10-03 13:22:43,000 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-10-03 13:22:43,001 [INFO] logging in using static token
+2025-10-03 13:44:27,280 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-10-03 13:46:08,193 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-10-03 13:46:08,196 [INFO] logging in using static token
+2025-10-03 13:46:22,174 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-10-03 13:46:22,175 [INFO] logging in using static token
+2025-10-03 13:51:51,441 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-10-03 13:51:51,443 [INFO] logging in using static token
+2025-10-03 13:51:52,599 [INFO] Shard ID None has connected to Gateway (Session ID: f2119ae2c71c34be12ea36455c03942c).
+2025-10-03 13:51:54,607 [INFO] Bot がオンラインになりました: チンパンG#7429 (1423525220848767030)
+2025-10-03 13:54:55,255 [ERROR] Ignoring exception in command None
+discord.ext.commands.errors.CommandNotFound: Command "chinchiro" is not found
+2025-10-03 13:58:08,149 [ERROR] Ignoring exception in command None
+discord.ext.commands.errors.CommandNotFound: Command "chinchiro" is not found
+2025-10-03 13:58:26,288 [WARNING] PyNaCl is not installed, voice will NOT be supported
+2025-10-03 13:58:26,290 [INFO] logging in using static token
+2025-10-03 13:58:27,453 [INFO] Shard ID None has connected to Gateway (Session ID: 398314970b6c0c7fd363637010cfbae1).
+2025-10-03 16:32:54,736 [INFO] Shard ID None has successfully RESUMED session 398314970b6c0c7fd363637010cfbae1.
